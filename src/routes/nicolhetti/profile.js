@@ -1,8 +1,8 @@
 export default {
 	name: 'Nicolhetti',
 	description: "If buying isn't owning, piracy isn't stealing.",
-	avatar: null,
-	// 'https://cdn.discordapp.com/avatars/388115586112159756/a_456644e30c9bb7505047f4a45275d92a.gif?size=128&ignore=true',
+	avatar:
+		'https://cdn.discordapp.com/avatars/388115586112159756/a_456644e30c9bb7505047f4a45275d92a.gif?size=128&ignore=true',
 	backgroundVideo:
 		'https://huggingface.co/spaces/Nicolhetti-Projects/Nicolhetti-Archives/resolve/main/Archive/bg00Nicolhetti.mp4',
 	backgroundImage: null,
