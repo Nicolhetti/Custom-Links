@@ -78,6 +78,18 @@ export default {
 			group: 'Redes'
 		},
 		{
+			label: 'Letterboxd',
+			url: 'https://letterboxd.com/nicolhetti/',
+			icon: 'letterboxd',
+			group: 'Redes'
+		},
+		{
+			label: 'Trakt',
+			url: 'https://app.trakt.tv/profile/nicolhetti',
+			icon: 'trakt',
+			group: 'Redes'
+		},
+		{
 			label: 'OnlyFans (18+)',
 			url: 'https://onlyfans.wtf/nicolhetti',
 			icon: 'onlyfans',
